@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="6a4235790ce842bd90c8864b1d061a76" Name="Diagram1">
+        <EntityTypeShape EntityType="ObuvDB_ChernenkayaModel.Categories" Width="1.5" PointX="0.75" PointY="4.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="ObuvDB_ChernenkayaModel.Manufacturers" Width="1.5" PointX="0.75" PointY="0.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="ObuvDB_ChernenkayaModel.OrderItems" Width="1.5" PointX="5.25" PointY="3.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="ObuvDB_ChernenkayaModel.Orders" Width="1.5" PointX="3" PointY="14.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ObuvDB_ChernenkayaModel.OrderStatuses" Width="1.5" PointX="0.75" PointY="12" IsExpanded="true" />
+        <EntityTypeShape EntityType="ObuvDB_ChernenkayaModel.PickupPoints" Width="1.5" PointX="0.75" PointY="14.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="ObuvDB_ChernenkayaModel.Products" Width="1.5" PointX="3" PointY="2.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="ObuvDB_ChernenkayaModel.ProductStocks" Width="1.5" PointX="5.25" PointY="6.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="ObuvDB_ChernenkayaModel.Roles" Width="1.5" PointX="1.5" PointY="20.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="ObuvDB_ChernenkayaModel.Sizes" Width="1.5" PointX="3" PointY="9.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="ObuvDB_ChernenkayaModel.Suppliers" Width="1.5" PointX="0.75" PointY="7.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="ObuvDB_ChernenkayaModel.Units" Width="1.5" PointX="0.75" PointY="9.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="ObuvDB_ChernenkayaModel.Users" Width="1.5" PointX="0.75" PointY="17.25" IsExpanded="true" />
+        <AssociationConnector Association="ObuvDB_ChernenkayaModel.FK_Products_Categories" ManuallyRouted="false" />
+        <AssociationConnector Association="ObuvDB_ChernenkayaModel.FK_Products_Manufacturers" ManuallyRouted="false" />
+        <AssociationConnector Association="ObuvDB_ChernenkayaModel.FK_OrderItems_Orders" ManuallyRouted="false" />
+        <AssociationConnector Association="ObuvDB_ChernenkayaModel.FK_OrderItems_Products" ManuallyRouted="false" />
+        <AssociationConnector Association="ObuvDB_ChernenkayaModel.FK_Orders_OrderStatuses" ManuallyRouted="false" />
+        <AssociationConnector Association="ObuvDB_ChernenkayaModel.FK_Orders_PickupPoints" ManuallyRouted="false" />
+        <AssociationConnector Association="ObuvDB_ChernenkayaModel.FK_Orders_Users" ManuallyRouted="false" />
+        <AssociationConnector Association="ObuvDB_ChernenkayaModel.FK_Products_Suppliers" ManuallyRouted="false" />
+        <AssociationConnector Association="ObuvDB_ChernenkayaModel.FK_Products_Units" ManuallyRouted="false" />
+        <AssociationConnector Association="ObuvDB_ChernenkayaModel.FK_ProductStocks_Products" ManuallyRouted="false" />
+        <AssociationConnector Association="ObuvDB_ChernenkayaModel.FK_ProductStocks_Sizes" ManuallyRouted="false" />
+        <AssociationConnector Association="ObuvDB_ChernenkayaModel.FK_Users_Roles" ManuallyRouted="false" />
+        <AssociationConnector Association="ObuvDB_ChernenkayaModel.CategorySizes" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
